@@ -1,0 +1,2 @@
+# khairat
+khairat kematian
